@@ -29,15 +29,59 @@ logobox {
   border-radius: 8px;
   box-shadow: 0 4px 10px #0012;
 }
+loginbox {
+  display: flex;
+  flex-direction: column;
+  background-color: #fff;
+  padding: 10px 15px;
+  border: 2px solid #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px #0012;
+}
+
 .logo-text {
   color: #111;
   font-size: 1.6rem;
   font-weight: 700;
 }
+
 .logo-title {
   color: #18f;
   font-size: 0.8rem;
   font-weight: 400;
   margin-left: 8px;
   margin-top: 6px;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-width: 250px;
+  max-width: 480px;
+}
+
+.login-title {
+  width: 100%;
+  background-color: #fff;
+  padding: 12px 18px;
+  padding-left: 8px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 4px;
+  box-shadow: 0 4px 6px #0002;
+  font-family: inherit;
+}
+
+.login-btn {
+  width: 100%;
+  background-color: #08f;
+  padding: 12px 16px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 4px;
+  box-shadow: 0 4px 6px #0002;
+  text-align: center;
+  color: #fff;
+  font-family: inherit;
 }
