@@ -1,0 +1,52 @@
+# 1. THÔNG TIN ẨN & CẤU HÌNH
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+service-account.json
+secrets.json
+config.local.js
+
+
+# 2. CƠ SỞ DỮ LIỆU & DỮ LIỆU NGƯỜI DÙNG
+*.sqlite
+*.sqlite3
+*.db
+*.sql
+data/
+uploads/
+logs/
+*.log
+
+
+# 3. THƯ VIỆN & FILE BUILD
+
+# Node.js / Frontend
+node_modules/
+dist/
+build/
+.next/
+.vite/
+npm-debug.log*
+yarn-error.log*
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# Rust
+target/
+
+# 4. RÁC HỆ ĐIỀU HÀNH & TRÌNH SOẠN THẢO
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.tmp
