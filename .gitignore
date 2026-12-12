@@ -1,6 +1,7 @@
 # 1. THÔNG TIN ẨN & CẤU HÌNH
 .env
 .env.*
+.dev.vars
 !.env.example
 *.pem
 *.key
